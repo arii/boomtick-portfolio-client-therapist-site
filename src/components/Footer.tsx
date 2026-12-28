@@ -177,7 +177,7 @@ export const Footer: React.FC<FooterProps> = ({
           <p className="text-stone-400">
             Developed by{" "}
             <a
-              href="https://boomtick.blog/services"
+              href="https://arii.github.io/consulting/"
               target="_blank"
               rel="noopener noreferrer"
               className="underline text-stone-300 hover:text-white transition font-semibold"
